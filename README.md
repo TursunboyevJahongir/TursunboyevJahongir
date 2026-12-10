@@ -8,23 +8,18 @@
 </picture>
 <!-- profile-illustration:end -->
 
-Software Engineer at **Megasoft**, focused on backend development.
+Software engineer with 6+ years in IT. I build backend systems, web, mobile and TV apps, and ship them to the App Store, Google Play and LG webOS.
 
-### Currently working on
+### Apps I've shipped
 
-**[MegaFilm](https://megafilm.uz)** — a streaming platform for films and series.
-
-My work covers backend services and APIs with **NestJS** and **Laravel**, as well as frontend development for the web and **LG webOS** with **React**.
+- **[MegaFilm](https://megafilm.uz)** — streaming platform for films and series, web and LG TV app
+- **[GpsPro](https://gps.megago.uz)** — fleet GPS tracking, on the App Store and Google Play
+- **[Essential Words](https://essentialwords.uz)** — my own app for learning the 4,000 Essential English Words
+- **[Qarz Dafta](https://qarzdaftar.essentialwords.uz)** — my own shared debt book for shops, on Google Play
 
 ### Currently learning
 
 Exploring **agent harnesses** and how to make **AI agents work together**.
-
-### Main tools
-
-- **Backend:** TypeScript, NestJS, PHP, Laravel
-- **Frontend:** React, webOS
-- **Data & infrastructure:** PostgreSQL, Redis, Docker
 
 ### Connect with me
 
