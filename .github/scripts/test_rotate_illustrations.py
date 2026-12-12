@@ -56,7 +56,7 @@ class RotationTests(unittest.TestCase):
                 seen = set(re.findall(r'srcset="([^"]+)"', first + second))
                 self.assertIn(image, seen)
                 reached.update(seen)
-        self.assertEqual(len(reached), sum(len(images) for images in rotation.IMAGES.values()))
+        self.assertEqual(reached, {image for images in rotation.IMAGES.values() for image in images})
 
     def test_rejects_missing_duplicate_and_reversed_markers(self):
         malformed = (

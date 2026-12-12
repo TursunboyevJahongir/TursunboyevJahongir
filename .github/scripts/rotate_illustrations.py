@@ -14,12 +14,14 @@ IMAGES = {
     "light": (
         "./img/freelance_day.gif",
         "./img/Designer.gif",
+        "./img/hacker-cat.gif",
         # Coding Vibe (#4).
         "https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif",
     ),
     "dark": (
         "./img/freelance_night.gif",
         "./img/Night.gif",
+        "./img/hacker-cat.gif",
     ),
 }
 

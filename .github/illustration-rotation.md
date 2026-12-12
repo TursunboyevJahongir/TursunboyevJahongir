@@ -8,8 +8,8 @@ of each hour. It updates only the marked picture block in the profile README
 and commits that file using GitHub's built-in token. No separate server,
 package installation or custom secret is required.
 
-The five selected illustrations are listed in `scripts/rotate_illustrations.py`:
-three light options and two dark options, kept to a calm, professional style. The previous image is excluded from each selection. The fallback image always
+The six selected illustrations are listed in `scripts/rotate_illustrations.py`:
+four light options and three dark options. The hacker cat is in both pools; the rest are calm, professional flat illustrations. The previous image is excluded from each selection. The fallback image always
 matches the selected light option. Existing GIF files are never rewritten.
 
 Local checks and a single local rotation:
