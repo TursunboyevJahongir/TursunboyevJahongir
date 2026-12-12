@@ -13,26 +13,13 @@ END = "<!-- profile-illustration:end -->"
 IMAGES = {
     "light": (
         "./img/freelance_day.gif",
-        "./img/developer.gif",
         "./img/Designer.gif",
-        "./img/ai-collaboration-light.gif",
-        "./img/ai-cat-boss-light.gif",
-        "./img/ai-robot-classroom-light.gif",
-        "./img/ai-teach-your-neighbor-light.gif",
         # Coding Vibe (#4).
         "https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif",
-        # Automatic Typing (#7).
-        "https://user-images.githubusercontent.com/74038190/212749168-86d6c7ab-98da-409b-998f-c5b74721badd.gif",
-        # Old Man Working (#8).
-        "https://user-images.githubusercontent.com/74038190/212746035-d5c61762-973c-44c0-aec7-887f3b7690e3.gif",
     ),
     "dark": (
         "./img/freelance_night.gif",
-        "./img/SpaceLamp.gif",
-        "./img/ai-agents-dark.gif",
-        "./img/ai-nap-time-dark.gif",
-        "./img/ai-bug-pingpong-dark.gif",
-        "./img/ai-code-review-dark.gif",
+        "./img/Night.gif",
     ),
 }
 
