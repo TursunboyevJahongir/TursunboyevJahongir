@@ -10,6 +10,12 @@
 
 Software engineer with 6+ years in IT. I build backend systems, web, mobile and TV apps, and ship them to the App Store, Google Play and LG webOS.
 
+### Interactive portfolio
+
+My portfolio traces my work since 2020, from backend development to leading a backend team. It features projects in ride-hailing, fleet tracking, streaming, and language learning, with a look at the technologies behind them. I built interactive scenes around the projects and an AR desk you can place in your room on a supported phone.
+
+**[Explore my portfolio](https://jahongir.kompakt.uz/)**
+
 ### Apps I've shipped
 
 - **[MegaFilm](https://megafilm.uz)** — streaming platform for films and series, web and LG TV app
